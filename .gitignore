@@ -1,0 +1,10 @@
+*.kicad_prl
+*.kicad_sch-bak
+*-backups/
+~*
+*.lck
+erc.rpt
+.env*
+*.pem
+*.key
+.DS_Store

@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "filename": "BarnAura.kicad_pro",
+    "version": 1
+  },
+  "sheets": [
+    [
+      "fa54eb5c-7617-51f8-8aa7-088a500039d1",
+      "Root"
+    ],
+    [
+      "3e24d88d-a1fb-5347-b161-37f19dc76d57",
+      "Cellular"
+    ],
+    [
+      "cfdd645c-a3b8-5aa5-9a54-05bb7e64a0cf",
+      "Sequence"
+    ],
+    [
+      "4d2c2efe-f482-5c00-9c3d-80fac2f7733e",
+      "Battery"
+    ],
+    [
+      "6f92a8d5-8838-5e03-8d9f-070153dee9bb",
+      "Gauge"
+    ],
+    [
+      "930b7d64-5239-5d46-9af6-7aaa86dcee35",
+      "Sensors"
+    ],
+    [
+      "25e38a5b-1f09-50ca-aeef-767fa54bf173",
+      "USB"
+    ],
+    [
+      "66a5f035-bd3f-54ce-b0d1-94bdebf037e0",
+      "Safety"
+    ]
+  ]
+}
